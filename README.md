@@ -1,3 +1,5 @@
+> **Archived.** This is a 2019 fork of the AgensGraph Node.js driver, repackaged as `@liberation-data/agensgraph` for early Drivine work. It is no longer maintained or used. For the driver, see the maintained project: https://github.com/skaiworldwide-oss/agensgraph-nodejs
+
 # agensgraph-nodejs
 AgensGraph client for node.js. To be used concurrently with [node-postgres](https://github.com/brianc/node-postgres). Adds AgensGraph compatability for node-postgres. Support for the Cypher query language, and vertex, edge and path graph data types.
 
